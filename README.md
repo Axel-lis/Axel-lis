@@ -30,9 +30,45 @@ Actualmente, también desarrollo herramientas propias en Rust y exploro nuevas f
 
 ---
 
-## 02 / Professional work
 
-Una selección de sistemas y productos en los que trabajo o he trabajado profesionalmente.
+## 02 / Flagship project
+
+<div align="center">
+
+### AXWorkspace
+
+**Local Agentic Development Infrastructure**
+
+![Rust](https://img.shields.io/badge/Rust-0D1117?style=for-the-badge&logo=rust&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=60A5FA)
+![MCP](https://img.shields.io/badge/MCP-0D1117?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+
+[![Explore AXWorkspace](https://img.shields.io/badge/Explore_AXWorkspace-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Axel-lis/axworkspace)
+
+</div>
+
+AXWorkspace es una herramienta de desarrollo nativa, escrita en Rust, que centraliza la gestión de proyectos, contextos y agentes de inteligencia artificial.
+
+Nace de una necesidad concreta: reducir la fragmentación de los entornos de desarrollo asistidos por IA y construir una infraestructura local, reproducible y controlable.
+
+| Capability | Description |
+| :--- | :--- |
+| Workspace Management | Gestión centralizada de proyectos y repositorios. |
+| Git Worktrees | Organización de entornos de trabajo independientes. |
+| Context Engineering | Resolución estructurada del contexto de cada proyecto. |
+| Agent Orchestration | Integración de múltiples runtimes de inteligencia artificial. |
+| Skills & MCP | Administración de capacidades y herramientas por contexto. |
+| Context Board | Exploración de conocimiento persistente y protocolos de memoria. |
+| Native Interface | Interfaz gráfica nativa y herramientas de línea de comandos. |
+
+> Built to solve my own engineering problems. Designed to be useful to other developers.
+
+---
+
+## 03 / Professional work
+
+Sistemas y productos desarrollados en contextos profesionales y comerciales.
 
 <table>
 <tr>
@@ -40,112 +76,81 @@ Una selección de sistemas y productos en los que trabajo o he trabajado profesi
 
 ### AxSign
 
-![Private](https://img.shields.io/badge/Proprietary_Software-30363D?style=flat-square&logo=lock&logoColor=white)
 ![SaaS](https://img.shields.io/badge/SaaS-1D4ED8?style=flat-square)
+![Proprietary](https://img.shields.io/badge/Proprietary-30363D?style=flat-square)
 
 **Electronic Signature & Digital Trust**
 
-Plataforma SaaS de firma electrónica orientada a la gestión segura de documentos y procesos de firma.
+Plataforma SaaS de firma electrónica, identidad digital e integridad documental.
 
-- Identidad digital y validación documental.
-- Integridad y trazabilidad de evidencias.
+- Validación de identidad y documentación.
+- Trazabilidad y auditoría de evidencias.
 - Procesamiento asíncrono.
-- Auditoría de operaciones.
-- Infraestructura y mantenimiento productivo.
+- Infraestructura y operación productiva.
 
 `Laravel` `PHP` `MySQL` `Redis` `Horizon`
 
 </td>
 <td width="50%" valign="top">
 
-### AXWorkspace
-
-![Private](https://img.shields.io/badge/Private_Project-30363D?style=flat-square)
-![Rust](https://img.shields.io/badge/Systems_Programming-1D4ED8?style=flat-square)
-
-**Agentic Development Infrastructure**
-
-Herramienta local de orquestación de entornos de desarrollo, construida en Rust.
-
-- Gestión de proyectos y repositorios.
-- Administración de Git worktrees.
-- Resolución de contextos de sesión.
-- Gestión de skills y servidores MCP.
-- Orquestación de múltiples agentes de IA.
-- Protocolos de memoria y persistencia de contexto.
-
-`Rust` `egui` `SQLite` `Git` `MCP`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### Credit Intelligence
 
-![Private](https://img.shields.io/badge/Proprietary_Software-30363D?style=flat-square)
 ![Fintech](https://img.shields.io/badge/Fintech-1D4ED8?style=flat-square)
+![Proprietary](https://img.shields.io/badge/Proprietary-30363D?style=flat-square)
 
 **Financial Systems & Decision Engines**
 
-Servicios de evaluación crediticia e integración de fuentes de información financiera.
+Servicios de evaluación crediticia y automatización de decisiones financieras.
 
 - APIs de evaluación y scoring.
 - Motores de reglas de negocio.
-- Integración de proveedores externos.
-- Automatización de evaluaciones.
+- Integración de fuentes externas.
 - Trazabilidad de decisiones.
 
 `Laravel` `REST APIs` `MySQL`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### Enterprise Applications
 
-![Private](https://img.shields.io/badge/Proprietary_Software-30363D?style=flat-square)
 ![Enterprise](https://img.shields.io/badge/Enterprise-1D4ED8?style=flat-square)
+![Proprietary](https://img.shields.io/badge/Proprietary-30363D?style=flat-square)
 
 **Business Software & Integrations**
 
-Desarrollo, modernización y mantenimiento de sistemas empresariales.
+Diseño, desarrollo y evolución de sistemas empresariales, plataformas administrativas y aplicaciones de autogestión.
 
-- Plataformas administrativas.
-- Aplicaciones de autogestión.
-- Integraciones entre sistemas.
-- Automatización de procesos.
-- Evolución de aplicaciones legacy.
-- Operación de servicios productivos.
+Modernización de aplicaciones legacy, integración de servicios, automatización de procesos y mantenimiento de sistemas productivos.
 
-`PHP` `JavaScript` `SQL` `APIs`
+`PHP` `JavaScript` `SQL` `REST APIs`
 
 </td>
 </tr>
 </table>
 
-> Estos proyectos contienen software propietario o de uso privado. Sus repositorios no están disponibles públicamente.
+> El código fuente de estos sistemas es propietario y no se encuentra disponible públicamente.
 
 ---
 
-## 03 / Public projects
+## 04 / Other public projects
 
-Herramientas, aplicaciones y experimentos personales disponibles en GitHub.
-
-| Project | Description | Technology |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**PC Health Scan**](https://github.com/Axel-lis/pc-health-scan) | Herramienta de diagnóstico para Windows orientada al rendimiento local. | `C` `Windows` |
+| [**PC Health Scan**](https://github.com/Axel-lis/pc-health-scan) | Herramienta nativa de diagnóstico y análisis de rendimiento para Windows. | `C` `Windows` |
 | [**EcoClean**](https://github.com/Axel-lis/ecoclean-page) | Aplicación web para un emprendimiento de limpieza sustentable. | `React` `JavaScript` |
-| [**Unfollowers IG**](https://github.com/Axel-lis/unfollowers_ig) | Script de análisis de seguidores de Instagram con procesamiento local de datos. | `Python` |
 
 <div align="center">
 
-[![Explore repositories](https://img.shields.io/badge/Explore_public_repositories-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Axel-lis?tab=repositories&type=public)
+[Explore public repositories](https://github.com/Axel-lis?tab=repositories&type=public)
 
 </div>
 
 ---
 
-## 04 / Engineering focus
+## 04.A / Engineering focus
 
 | Domain | Focus |
 | :--- | :--- |
