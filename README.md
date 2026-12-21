@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=220&section=header&text=Axel%20Liscovsky&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Systems%20Builder&descSize=17&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=230&section=header&text=Axel%20Liscovsky&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Systems%20Builder&descSize=17&descAlignY=58" width="100%" />
 
-### Building software with purpose, autonomy and engineering discipline.
+### Building reliable systems. Solving meaningful problems.
 
 **Software Developer · Técnico Superior en Programación**
 
-📍 Santa Rosa, La Pampa — Argentina
+Santa Rosa, La Pampa — Argentina 🇦🇷
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://axelliscovsky-portfolio.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Axel-lis)
@@ -18,19 +18,21 @@
 
 ## 01 / About me
 
-Soy desarrollador de software y constructor de sistemas. Me interesa transformar problemas complejos en soluciones simples de operar, confiables y sostenibles en el tiempo.
+Soy desarrollador de software. Me interesa construir sistemas que resuelvan problemas reales, que sean confiables en producción y que puedan evolucionar sin perder claridad.
 
-Trabajo en el diseño, desarrollo y evolución de aplicaciones productivas, desde la arquitectura inicial hasta su despliegue, mantenimiento y operación.
+Trabajo en todo el ciclo de vida del software: desde la comprensión del problema y el diseño de la arquitectura hasta la implementación, el despliegue y la operación.
 
-Mi experiencia abarca sistemas financieros, firma electrónica, identidad digital, evaluación crediticia, integraciones, automatización e infraestructura.
+Mi experiencia se concentra en sistemas financieros, plataformas SaaS, firma electrónica, identidad digital, integraciones, automatización e infraestructura.
 
-Actualmente también exploro el desarrollo de herramientas en **Rust**, la ingeniería de contexto y la orquestación de agentes de inteligencia artificial aplicados al ciclo de desarrollo de software.
+Actualmente, también desarrollo herramientas propias en Rust y exploro nuevas formas de integrar agentes de inteligencia artificial en los procesos de ingeniería de software.
 
 > No me interesa solamente que el software funcione. Me interesa entender por qué funciona, cómo puede fallar y cómo hacerlo evolucionar.
 
 ---
 
-## 02 / Selected projects
+## 02 / Professional work
+
+Una selección de sistemas y productos en los que trabajo o he trabajado profesionalmente.
 
 <table>
 <tr>
@@ -38,15 +40,18 @@ Actualmente también exploro el desarrollo de herramientas en **Rust**, la ingen
 
 ### AxSign
 
-**Electronic Signature & Document Integrity**
+![Private](https://img.shields.io/badge/Proprietary_Software-30363D?style=flat-square&logo=lock&logoColor=white)
+![SaaS](https://img.shields.io/badge/SaaS-1D4ED8?style=flat-square)
 
-Plataforma SaaS de firma electrónica orientada a la gestión segura de documentos, identidad digital y trazabilidad de procesos.
+**Electronic Signature & Digital Trust**
 
-- Flujos de firma electrónica.
-- Validación de identidad y documentación.
-- Integridad y auditoría de evidencias.
+Plataforma SaaS de firma electrónica orientada a la gestión segura de documentos y procesos de firma.
+
+- Identidad digital y validación documental.
+- Integridad y trazabilidad de evidencias.
 - Procesamiento asíncrono.
-- Infraestructura y operación productiva.
+- Auditoría de operaciones.
+- Infraestructura y mantenimiento productivo.
 
 `Laravel` `PHP` `MySQL` `Redis` `Horizon`
 
@@ -55,19 +60,21 @@ Plataforma SaaS de firma electrónica orientada a la gestión segura de document
 
 ### AXWorkspace
 
+![Private](https://img.shields.io/badge/Private_Project-30363D?style=flat-square)
+![Rust](https://img.shields.io/badge/Systems_Programming-1D4ED8?style=flat-square)
+
 **Agentic Development Infrastructure**
 
 Herramienta local de orquestación de entornos de desarrollo, construida en Rust.
 
-- Gestión de repositorios y worktrees.
-- Resolución de contextos de proyecto.
-- Administración de skills y servidores MCP.
-- Integración con múltiples runtimes de IA.
-- Context Board y protocolos de memoria.
+- Gestión de proyectos y repositorios.
+- Administración de Git worktrees.
+- Resolución de contextos de sesión.
+- Gestión de skills y servidores MCP.
+- Orquestación de múltiples agentes de IA.
+- Protocolos de memoria y persistencia de contexto.
 
-`Rust` `egui` `SQLite` `MCP` `Git`
-
-[Explore repository →](https://github.com/Axel-lis/axworkspace)
+`Rust` `egui` `SQLite` `Git` `MCP`
 
 </td>
 </tr>
@@ -76,15 +83,18 @@ Herramienta local de orquestación de entornos de desarrollo, construida en Rust
 
 ### Credit Intelligence
 
+![Private](https://img.shields.io/badge/Proprietary_Software-30363D?style=flat-square)
+![Fintech](https://img.shields.io/badge/Fintech-1D4ED8?style=flat-square)
+
 **Financial Systems & Decision Engines**
 
-Desarrollo de servicios de evaluación crediticia e integración de fuentes de información financiera.
+Servicios de evaluación crediticia e integración de fuentes de información financiera.
 
 - APIs de evaluación y scoring.
 - Motores de reglas de negocio.
-- Integración de fuentes externas.
-- Automatización de decisiones.
-- Trazabilidad de evaluaciones.
+- Integración de proveedores externos.
+- Automatización de evaluaciones.
+- Trazabilidad de decisiones.
 
 `Laravel` `REST APIs` `MySQL`
 
@@ -93,15 +103,19 @@ Desarrollo de servicios de evaluación crediticia e integración de fuentes de i
 
 ### Enterprise Applications
 
+![Private](https://img.shields.io/badge/Proprietary_Software-30363D?style=flat-square)
+![Enterprise](https://img.shields.io/badge/Enterprise-1D4ED8?style=flat-square)
+
 **Business Software & Integrations**
 
-Desarrollo y evolución de plataformas empresariales, sistemas administrativos y aplicaciones de autogestión.
+Desarrollo, modernización y mantenimiento de sistemas empresariales.
 
-- Modernización de sistemas legacy.
-- Dashboards y herramientas operativas.
-- Integraciones entre plataformas.
+- Plataformas administrativas.
+- Aplicaciones de autogestión.
+- Integraciones entre sistemas.
 - Automatización de procesos.
-- Mantenimiento de sistemas productivos.
+- Evolución de aplicaciones legacy.
+- Operación de servicios productivos.
 
 `PHP` `JavaScript` `SQL` `APIs`
 
@@ -109,29 +123,44 @@ Desarrollo y evolución de plataformas empresariales, sistemas administrativos y
 </tr>
 </table>
 
+> Estos proyectos contienen software propietario o de uso privado. Sus repositorios no están disponibles públicamente.
+
+---
+
+## 03 / Public projects
+
+Herramientas, aplicaciones y experimentos personales disponibles en GitHub.
+
+| Project | Description | Technology |
+| :--- | :--- | :--- |
+| [**PC Health Scan**](https://github.com/Axel-lis/pc-health-scan) | Herramienta de diagnóstico para Windows orientada al rendimiento local. | `C` `Windows` |
+| [**EcoClean**](https://github.com/Axel-lis/ecoclean-page) | Aplicación web para un emprendimiento de limpieza sustentable. | `React` `JavaScript` |
+| [**Unfollowers IG**](https://github.com/Axel-lis/unfollowers_ig) | Script de análisis de seguidores de Instagram con procesamiento local de datos. | `Python` |
+
 <div align="center">
 
-[**Explore my portfolio →**](https://axelliscovsky-portfolio.vercel.app/)
+[![Explore repositories](https://img.shields.io/badge/Explore_public_repositories-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Axel-lis?tab=repositories&type=public)
 
 </div>
 
 ---
 
-## 03 / Engineering focus
+## 04 / Engineering focus
 
 | Domain | Focus |
 | :--- | :--- |
 | **Software Architecture** | Diseño modular, mantenibilidad y evolución de sistemas. |
-| **Backend Engineering** | APIs, servicios, reglas de negocio y procesamiento asíncrono. |
-| **Security & Integrity** | Identidad digital, evidencias, auditoría y trazabilidad. |
-| **Financial Technology** | Evaluación crediticia, integraciones y sistemas transaccionales. |
-| **Infrastructure** | Despliegues, observabilidad, estabilidad y operación productiva. |
+| **Backend Engineering** | APIs, servicios, procesamiento asíncrono y lógica de negocio. |
+| **Digital Trust** | Firma electrónica, identidad digital e integridad documental. |
+| **Financial Technology** | Evaluación crediticia, sistemas financieros e integraciones. |
+| **Security & Reliability** | Auditoría, trazabilidad, resiliencia y estabilidad productiva. |
+| **Infrastructure** | Despliegues, servidores, contenedores y operación de servicios. |
 | **Agentic Engineering** | Context engineering, MCP, memoria y orquestación de agentes. |
-| **Developer Experience** | Herramientas locales, automatización y productividad técnica. |
+| **Developer Experience** | Herramientas locales, automatización y flujos de desarrollo. |
 
 ---
 
-## 04 / Technology ecosystem
+## 05 / Technology ecosystem
 
 ### Languages
 
@@ -140,6 +169,7 @@ Desarrollo y evolución de plataformas empresariales, sistemas administrativos y
 ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
 
 ### Backend & Services
 
@@ -147,15 +177,16 @@ Desarrollo y evolución de plataformas empresariales, sistemas administrativos y
 ![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=5FA04E)
 ![Express](https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![REST](https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge)
 
-### Frontend
+### Frontend & Native Applications
 
 ![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=646CFF)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-0D1117?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
 ![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css&logoColor=1572B6)
+![egui](https://img.shields.io/badge/egui-0D1117?style=for-the-badge&logo=rust&logoColor=white)
 
 ### Data & Persistence
 
@@ -174,61 +205,97 @@ Desarrollo y evolución de plataformas empresariales, sistemas administrativos y
 ![AWS](https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logoColor=FF9900)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0D1117?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
 ![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH-0D1117?style=for-the-badge&logo=gnubash&logoColor=white)
 
-### AI & Automation
+### AI & Agentic Engineering
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-0D1117?style=for-the-badge&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-0D1117?style=for-the-badge&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-0D1117?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&logo=n8n&logoColor=EA4B71)
 ![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-0D1117?style=for-the-badge)
 ![OpenCode](https://img.shields.io/badge/OpenCode-0D1117?style=for-the-badge)
 ![Hermes](https://img.shields.io/badge/Hermes_Agent-0D1117?style=for-the-badge)
+![Engram](https://img.shields.io/badge/Engram-0D1117?style=for-the-badge)
 
 ---
 
-## 05 / Engineering principles
+## 06 / Engineering philosophy
 
 ```yaml
 engineering:
   clarity:       "Understand before implementing."
   architecture:  "Design for change, not speculation."
+  simplicity:    "Complexity must justify its existence."
   security:      "Integrity is a requirement, not a feature."
   reliability:   "Production is the real test."
   autonomy:      "Own decisions and their consequences."
   collaboration: "Share context, knowledge and responsibility."
   automation:    "Automate repetition, not judgment."
+  learning:      "Stay curious. Keep building."
 ```
 
-Durante muchos años trabajé con un alto grado de autonomía, asumiendo responsabilidades que van más allá de escribir código.
+### Autonomy & ownership
 
-Esa experiencia me enseñó a tomar decisiones técnicas, entender las necesidades del negocio y responsabilizarme por el comportamiento de los sistemas en producción.
+Durante gran parte de mi carrera trabajé con un alto grado de autonomía, asumiendo responsabilidades que van más allá de escribir código.
 
-Hoy también disfruto cada vez más del trabajo colaborativo, el intercambio de perspectivas y la construcción de equipos capaces de compartir conocimiento y responsabilidad.
+Aprendí a tomar decisiones técnicas, comprender las necesidades del negocio y responsabilizarme por el comportamiento de los sistemas en producción.
 
-Creo en la ingeniería como una disciplina de aprendizaje continuo, no como una acumulación de frameworks.
+### Collaboration & knowledge sharing
+
+Con el tiempo fui incorporando cada vez más el trabajo colaborativo a mi forma de desarrollar software.
+
+Disfruto compartir conocimiento, contrastar perspectivas técnicas y construir equipos donde la autonomía individual conviva con la responsabilidad colectiva.
+
+### AI as an engineering tool
+
+Me interesa la inteligencia artificial como una extensión de las capacidades de ingeniería, no como un reemplazo del criterio técnico.
+
+Exploro arquitecturas agénticas, herramientas de desarrollo asistido, persistencia de contexto y automatización de flujos de trabajo, priorizando la verificabilidad y el control sobre los resultados.
 
 ---
 
-## 06 / Currently exploring
+## 07 / Currently exploring
 
-- **Rust & Systems Programming** — herramientas nativas y software de alto rendimiento.
-- **Agentic Software Engineering** — coordinación de agentes especializados y runtimes.
-- **Context Engineering** — persistencia de conocimiento y contextos reproducibles.
-- **Digital Trust** — integridad documental, identidad y evidencia verificable.
-- **Software Reliability** — resiliencia, observabilidad y reducción de deuda técnica.
+```text
+[01] Rust & Systems Programming
+     Native applications, CLI tools and developer infrastructure.
+
+[02] Agentic Software Engineering
+     Multi-agent orchestration, specialized runtimes and workflows.
+
+[03] Context Engineering
+     Persistent knowledge, reproducible sessions and memory protocols.
+
+[04] Digital Trust
+     Document integrity, identity verification and auditable evidence.
+
+[05] Software Reliability
+     Observability, resilience and sustainable software architecture.
+```
 
 ---
 
-## 07 / GitHub activity
+## 08 / Beyond the code
+
+Me interesa entender cómo funcionan las cosas, cuestionar decisiones técnicas y encontrar mejores formas de resolver problemas.
+
+No considero que la ingeniería de software se trate únicamente de dominar lenguajes o frameworks. También implica comprender el contexto, administrar la complejidad y construir soluciones que puedan sostenerse en el tiempo.
+
+Siempre me gustó crear cosas. Poder dedicarme profesionalmente a eso es algo que valoro profundamente.
+
+---
+
+## 09 / GitHub activity
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/2563eb/Axel-lis" alt="GitHub contribution chart" width="95%" />
+<img src="https://ghchart.rshah.org/2563eb/Axel-lis" alt="GitHub contribution activity" width="95%" />
 
 <br/>
 
-[![GitHub Profile](https://img.shields.io/badge/Explore_my_repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Axel-lis?tab=repositories)
+[![Repositories](https://img.shields.io/badge/Repositories-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Axel-lis?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/Visit_my_portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://axelliscovsky-portfolio.vercel.app/)
 
 </div>
 
@@ -238,14 +305,12 @@ Creo en la ingeniería como una disciplina de aprendizaje continuo, no como una 
 
 ### Build thoughtfully. Ship responsibly. Keep learning.
 
-Siempre me gustó crear cosas, entender cómo funcionan y encontrar mejores formas de resolver problemas.
-
-Poder dedicarme profesionalmente a eso es algo que valoro profundamente.
+*Software is never just about code.*
 
 **Thanks for stopping by.**
 
 [Portfolio](https://axelliscovsky-portfolio.vercel.app/) · [GitHub](https://github.com/Axel-lis)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=110&section=footer" width="100%" />
 
 </div>
